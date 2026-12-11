@@ -9,7 +9,6 @@
   const DICT = {
     de: {
       tagline: 'Deine Server – immer dabei', user: 'Benutzer', password: 'Passwort', code: '2FA-Code', login: 'Anmelden', loggingIn: 'Anmelden …',
-      loginHint: 'Den Code zeigt deine Authenticator-App. Benutzer legst du auf dem Server an: s3cure-agent user add <name> --admin',
       servers: 'Server', oneServer: '1 Server', nServers: '{n} Server', ok: 'Alles gut', warn: '{n} Warnung', warnN: '{n} Warnungen', offline: 'Nicht erreichbar',
       cpu: 'CPU', ram: 'RAM', disk: 'Platte', uptime: 'Läuft seit', network: 'Netzwerk', cores: '{n} Kerne · Last {l}', of: '{a} von {b}', free: '{a} frei',
       status: 'Status', services: 'Dienste', docker: 'Docker', more: 'Mehr', history: 'Verlauf', h24: '24 Std.', d7: '7 Tage', system: 'System',
@@ -330,7 +329,6 @@
     },
     en: {
       tagline: 'Your servers – always with you', user: 'User', password: 'Password', code: '2FA code', login: 'Sign in', loggingIn: 'Signing in…',
-      loginHint: 'Your authenticator app shows the code. Create users on the server: s3cure-agent user add <name> --admin',
       servers: 'Servers', oneServer: '1 server', nServers: '{n} servers', ok: 'All good', warn: '{n} warning', warnN: '{n} warnings', offline: 'Unreachable',
       cpu: 'CPU', ram: 'RAM', disk: 'Disk', uptime: 'Uptime', network: 'Network', cores: '{n} cores · load {l}', of: '{a} of {b}', free: '{a} free',
       status: 'Status', services: 'Services', docker: 'Docker', more: 'More', history: 'History', h24: '24 h', d7: '7 days', system: 'System',
@@ -744,7 +742,6 @@
         <div class="field"><label for="c">${t('code')}</label><input id="c" name="code" class="code" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="one-time-code" required></div>
         <div class="err" hidden></div>
         <button class="btn primary block" type="submit">${t('login')}</button>
-        <p class="hint">${esc(t('loginHint'))}</p>
       </form>`;
     const f = $('form', app);
     const u = store.get('s3:user');
